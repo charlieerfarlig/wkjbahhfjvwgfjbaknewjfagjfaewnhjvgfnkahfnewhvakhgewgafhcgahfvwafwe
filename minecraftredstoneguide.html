@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Redstone Guide</title>
+
+  <style>
+    body {
+      margin: 0;
+      background-color: red;
+      background-image: url('minecraft-1618089_1920.jpg'); /* background back */
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Center wrapper for h1 */
+    .title-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+      opacity: 0;
+      transform: translateY(-50px);
+      transition: all 1s ease;
+    }
+
+    .title-wrapper.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h1 {
+      color: black;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-align: center;
+      background-color: rgba(255, 255, 255, 0.5);
+      text-shadow:
+        -1px -1px 0 rgba(255, 255, 255, 0.5),
+         1px -1px 0 rgba(255, 255, 255, 0.5),
+        -1px  1px 0 rgba(255, 255, 255, 0.5),
+         1px  1px 0 rgba(255, 255, 255, 0.5);
+    }
+
+    /* BOTTOM BUTTON BAR */
+    .bottom-buttons {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+      gap: 20px;
+    }
+
+    /* BUTTON STYLE */
+    .bottom-buttons a {
+      display: inline-block;
+      width: 200px;
+      height: 60px;
+      line-height: 60px;
+      text-align: center;
+      background: #4a90e2;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 22px;
+      font-weight: bold;
+      box-sizing: border-box;
+      transition: 0.5s;
+    }
+
+    /* FLASHING HOVER EFFECT */
+    .bottom-buttons a:hover {
+      animation: flash 1s infinite;
+    }
+
+    @keyframes flash {
+      0%, 100% { background-color: #4a90e2; color: white; }
+      50% { background-color: yellow; color: black; }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="title-wrapper" id="title">
+    <h1>Minecraft Redstone Guide with a little non-redstone builds</h1>
+  </div>
+
+  <!-- FIXED BOTTOM BUTTONS -->
+  <div class="bottom-buttons">
+    <a href="farms.html">Farms</a>
+    <a href="traps.html">Traps</a>
+    <a href="doors.html">Doors</a>
+  </div>
+
+  <script>
+    // Make the title pop up on page load
+    window.addEventListener('load', () => {
+      document.getElementById('title').classList.add('show');
+    });
+  </script>
+
+</body>
+</html>

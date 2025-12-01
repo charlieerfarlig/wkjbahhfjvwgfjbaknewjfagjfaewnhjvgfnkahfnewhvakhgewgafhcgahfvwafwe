@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farm Videos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      /* Background image */
+      background-image: url('minecraft-1618089_1920.jpg');
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Center wrapper for h1 */
+    .title-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    h1 {
+      color: black; /* text color */
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-align: center;
+      background-color: rgba(255, 255, 255, 0.5); /* semi-transparent white background */
+      text-shadow:
+        -1px -1px 0 rgba(255, 255, 255, 0.5),
+         1px -1px 0 rgba(255, 255, 255, 0.5),
+        -1px  1px 0 rgba(255, 255, 255, 0.5),
+         1px  1px 0 rgba(255, 255, 255, 0.5);
+    }
+
+    /* VIDEO CONTAINER */
+    .video-row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap; /* wrap videos on smaller screens */
+      margin: 20px 0;
+    }
+
+    .video-row iframe {
+      width: 400px;
+      height: 225px;
+      border: none;
+    }
+
+    /* BOTTOM BUTTON BAR */
+    .bottom-buttons {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+      gap: 20px;
+    }
+
+    /* BUTTON STYLE */
+    .bottom-buttons a {
+      display: inline-block;
+      width: 200px;
+      height: 60px;
+      line-height: 60px;
+      text-align: center;
+      background: #4a90e2;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 22px;
+      font-weight: bold;
+      box-sizing: border-box;
+      transition: 0.5s;
+    }
+
+    /* FLASHING HOVER EFFECT */
+    .bottom-buttons a:hover {
+      animation: flash 1s infinite;
+    }
+
+    @keyframes flash {
+      0%, 100% { background-color: #4a90e2; color: white; }
+      50% { background-color: yellow; color: black; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="title-wrapper">
+    <h1>Here is where you get your farms working: Video 1 is wheat and Video 2 is 4 basics</h1>
+  </div>
+
+  <div class="video-row">
+    <iframe src="https://www.youtube.com/embed/MFeKPeg1WYs?si=e8YcYS2FOsfZDX-i" title="Video 1" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/Z3bzbFuwZjQ?si=IzCD7ODlXL5Iw6Ie" title="Video 2" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/yyo7BN2r17Y?si=J5D1QEfc0u7AyKCf" title="Video 3" allowfullscreen></iframe>
+  </div>
+
+  <!-- FIXED BOTTOM BUTTONS -->
+  <div class="bottom-buttons">
+    <a href="minecraftredstoneguide.html">Minecraft Redstone Guide</a>
+    <a href="traps.html">Traps</a>
+    <a href="doors.html">Doors</a>
+  </div>
+
+</body>
+</html>
